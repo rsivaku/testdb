@@ -1,0 +1,308 @@
+@import url("https://fonts.googleapis.com/css2?family=Cactus+Classical+Serif&family=Gloock&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans+Mono:wdth,wght@75,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+
+#white {
+  height: 20px;
+  background: white;
+}
+
+#parent {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 20px;
+  gap: 30px;
+}
+
+#left {
+  width: 60%;
+  padding: 20px;
+}
+
+#left h1 {
+  font-size: clamp(1.8rem, 3.5vw + 0.25rem, 2.5rem);
+  font-weight: 500;
+  text-align: left;
+  font-family: "Kantumruy Pro";
+  color: #004b96;
+}
+
+#left p {
+  font-size: clamp(0.5rem, 3.5vw + 0.25rem, 1.2rem);
+  font-family: "Merriweather", serif;
+  width: 500px;
+  letter-spacing: 0.1em;
+  line-height: 1.359em;
+}
+
+.image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  aspect-ratio: 4 / 3;
+  transform: translateY(23px);
+}
+
+.classroom-image {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.officer-title-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  margin-bottom: 10px;
+}
+
+.officer-title-wrapper {
+  position: relative;
+  display: inline-block;
+  margin: 40px auto 10px;
+  width: fit-content;
+}
+
+.officer-title-shadow {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 100%;
+  height: 100%;
+  background-color: #aaffff;
+  z-index: 1;
+}
+
+.officer-title-box {
+  position: relative;
+  background-color: white;
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  font-weight: 600;
+  padding: clamp(8px, 1.2vw, 12px) clamp(14px, 2vw, 20px);
+  z-index: 2;
+  display: inline-block;
+  border-radius: 0;
+  text-wrap: balance;
+}
+
+.coogchallengers-officer-title-box {
+  position: relative;
+  background-color: white;
+  font-size: clamp(1.3rem, 3.5vw, 2rem);
+  font-weight: 600;
+  padding: clamp(8px, 1.2vw, 12px) clamp(14px, 2vw, 20px);
+  z-index: 2;
+  display: inline-block;
+  border-radius: 0;
+  text-wrap: balance;
+}
+
+.officer-title-link {
+  text-decoration: none;
+  color: inherit;
+  outline: none;
+}
+
+.officer-title-link:hover,
+.officer-title-link:focus {
+  text-decoration: underline;
+  text-decoration-color: #004b96;
+  outline: none;
+}
+
+
+.officer-title-bold {
+  color: black;
+  font-weight: 700;
+}
+
+.officer-title-blue {
+  color: #004b96;
+  font-weight: 700;
+}
+
+.officer-section {
+  background-color: #3385ad;
+  padding: 40px 0;
+}
+
+.officer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.officer-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background: #3385ad;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2), 0 0 8px rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease;
+  max-height: 300px;
+  overflow: visible;
+  border: 3px solid #fdfdfd;
+}
+
+.officer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25),
+    0 0 10px rgba(255, 255, 255, 0.08);
+}
+
+.officer-image-container {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #f0f0f0;
+  margin-bottom: 15px;
+  flex-shrink: 0;
+}
+
+.officer-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.officer-name {
+  margin: 10px 0 5px;
+  color: #fdfdfd;
+  font-size: 1.2rem;
+}
+
+.officer-position {
+  margin: 0 0 10px;
+  color: #fdfdfd;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.officer-description {
+  color: #7f8c8d;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.icon-corner {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 8px;
+  z-index: 3;
+}
+
+.icon-corner.bottom-right {
+  bottom: 10px;
+  right: 10px;
+  flex-direction: row-reverse;
+}
+
+.linkedin-link {
+  margin: 0;
+  display: inline-block;
+}
+
+.linkedin-icon {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s ease;
+}
+
+.linkedin-icon:hover {
+  transform: scale(1.1);
+}
+
+.discord-container {
+  position: relative;
+  display: inline-block;
+}
+
+.discord-icon {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.discord-icon:hover {
+  transform: scale(1.1);
+}
+
+.discord-popup {
+  position: absolute;
+  top: 5%;
+  left: auto;
+  right: calc(100% + 8px);
+  transform: translateY(-50%);
+  background-color: #004b96;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  font-weight: bold;
+  z-index: 9999;
+  pointer-events: auto;
+  user-select: text;
+  cursor: text;
+}
+
+.copied-tooltip {
+  background-color: #00b894;
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+.discord-container:hover .discord-popup,
+.discord-popup:hover {
+  visibility: visible;
+  opacity: 1;
+}
+
+@media (max-width: 1165px) {
+  #parent {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  #left {
+    width: 100%;
+    padding: 12px 16px;
+    order: 1;
+    text-align: center;
+  }
+
+  #left h1 {
+    text-align: center;
+    width: 100%;
+  }
+
+  #left p {
+    width: auto;
+    max-width: 60ch;
+    margin: 10px auto 0;
+    text-align: center;
+  }
+
+  .image-wrapper {
+    order: 2;
+  }
+}
